@@ -1,0 +1,29 @@
+:root[data-theme="light"] {
+    --color-bg: #f7f7fb;
+    --color-card: #ffffff;
+    --color-primary: #4b5dff;
+    --color-primary-dark: #2d3ccf;
+    --color-text: #1d1d2b;
+    --color-muted: #5c5c6f;
+    --color-border: #e2e2f0;
+}
+
+:root[data-theme="dark"] {
+    --color-bg: #0d0f23;
+    --color-card: #161935;
+    --color-primary: #9fb4ff;
+    --color-primary-dark: #dee5ff;
+    --color-text: #f7f8ff;
+    --color-muted: #a2a8cf;
+    --color-border: #2a2e57;
+}
+
+body[data-theme="dark"] .site-footer {
+    background: #010210;
+}
+
+body[data-theme="dark"] .btn.secondary {
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+

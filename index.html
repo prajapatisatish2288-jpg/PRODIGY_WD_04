@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio | Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-theme="light">
+    <header class="site-header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">Dev<span>Portfolio</span></a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                <span class="theme-toggle__icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container fade-in-up">
+            <div class="hero__content">
+                <div class="eyebrow">Front-End Developer</div>
+                <h1>Hi, I'm <span>Alex Taylor.</span> I build clean, human-centered web experiences.</h1>
+                <p>
+                    Passionate about translating ideas into responsive interfaces using HTML, CSS, and JavaScript.
+                    Currently focused on accessibility, motion design, and performant front-end architectures.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn primary" href="projects.html">View Projects</a>
+                    <a class="btn secondary" href="assets/AlexTaylor_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+                </div>
+                <ul class="hero__socials">
+                    <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="mailto:alex@example.com">Email</a></li>
+                </ul>
+            </div>
+            <div class="hero__media">
+                <div class="profile-frame">
+                    <img src="assets/images/profile-placeholder.jpg" alt="Alex Taylor portrait">
+                </div>
+            </div>
+        </section>
+
+        <section class="skills container fade-in-up" id="skills">
+            <header class="section-header">
+                <p class="eyebrow">Core Skills</p>
+                <h2>Tools I Rely On</h2>
+            </header>
+            <div class="skills__grid">
+                <article class="skill-card">
+                    <h3>HTML & Accessibility</h3>
+                    <p>Semantic markup, ARIA patterns, and structure that supports assistive technologies.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>CSS & Motion</h3>
+                    <p>Modern layouts with Grid/Flexbox, component libraries, and purposeful micro-interactions.</p>
+                </article>
+                <article class="skill-card">
+                    <h3>JavaScript & UI Logic</h3>
+                    <p>Reusable components, fetch APIs, and stateful interactions without heavy frameworks.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured container fade-in-up" id="featured">
+            <header class="section-header">
+                <p class="eyebrow">Highlighted Work</p>
+                <h2>Featured Project</h2>
+            </header>
+            <div class="featured__content">
+                <div>
+                    <h3>Mindful Tasks Dashboard</h3>
+                    <p>
+                        A productivity dashboard that syncs tasks across devices, supports drag-and-drop,
+                        and includes curated focus playlists. Crafted with vanilla JavaScript and local storage.
+                    </p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="featured__links">
+                        <a href="https://github.com/" target="_blank" rel="noopener">View Code</a>
+                        <a href="https://example.com" target="_blank" rel="noopener">Live Demo</a>
+                    </div>
+                </div>
+                <img src="assets/images/project-featured.jpg" alt="Screenshot of the Mindful Tasks dashboard">
+            </div>
+        </section>
+
+        <section class="cta container fade-in-up">
+            <div>
+                <p class="eyebrow">Let’s Build Together</p>
+                <h2>Ready to collaborate on a new idea?</h2>
+                <p>Available for freelance projects, internships, and full-time roles starting this semester.</p>
+            </div>
+            <a class="btn primary" href="contact.html">Contact Me</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p>© <span id="year"></span> Alex Taylor. All rights reserved.</p>
+            <div class="footer__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:alex@example.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/theme.js" defer></script>
+</body>
+</html>
+

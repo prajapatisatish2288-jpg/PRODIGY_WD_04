@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio | Projects</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-theme="light">
+    <header class="site-header">
+        <div class="container header__inner">
+            <a class="logo" href="index.html">Dev<span>Portfolio</span></a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a class="active" href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle color theme">
+                <span class="theme-toggle__icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container projects-page">
+        <section class="page-hero fade-in-up">
+            <p class="eyebrow">Project Spotlight</p>
+            <h1>Personal projects that highlight my process.</h1>
+            <p>Each build focuses on pairing intuitive UX with clean, performant code.</p>
+        </section>
+
+        <section class="projects-grid fade-in-up">
+            <article class="project-card">
+                <img src="assets/images/project-1.jpg" alt="Preview of Horizon Travel website">
+                <div class="project-card__body">
+                    <h2>Horizon Travel Planner</h2>
+                    <p>
+                        A travel inspiration site that surfaces city guides, integrates weather APIs,
+                        and lets users build drag-and-drop itineraries saved locally.
+                    </p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS Grid</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="project-card__links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">View Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="assets/images/project-2.jpg" alt="Preview of wellness app">
+                <div class="project-card__body">
+                    <h2>Pulse Wellness Tracker</h2>
+                    <p>
+                        A responsive dashboard for daily wellness habits, featuring progressive charts,
+                        streak reminders, and offline syncing.
+                    </p>
+                    <ul class="tags">
+                        <li>Vanilla JS</li>
+                        <li>Chart.js</li>
+                        <li>Local Storage</li>
+                    </ul>
+                    <div class="project-card__links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">View Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="assets/images/project-3.jpg" alt="Preview of design system">
+                <div class="project-card__body">
+                    <h2>Northstar Design System</h2>
+                    <p>
+                        A modular UI kit with documented tokens, components, and usage guidelines
+                        to speed up product launches for a non-profit incubator.
+                    </p>
+                    <ul class="tags">
+                        <li>Design Systems</li>
+                        <li>SCSS</li>
+                        <li>Storybook</li>
+                    </ul>
+                    <div class="project-card__links">
+                        <a href="#">Live Demo</a>
+                        <a href="#">View Code</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p>© <span id="year"></span> Alex Taylor. All rights reserved.</p>
+            <div class="footer__links">
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:alex@example.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/theme.js" defer></script>
+</body>
+</html>
+
